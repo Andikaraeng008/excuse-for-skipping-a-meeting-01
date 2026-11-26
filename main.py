@@ -11,10 +11,10 @@ program never writes inside the repo.
 
 import os
 
-# The excuse: a dark joke with the twist in the final words, the
-# calendar declared the speaker dead and the funeral starts at 2 p.m.
+# The excuse: a self-deprecating joke with the twist in the final words,
+# the speaker practiced "let's circle back" until his reflection resigned.
 # Line length: 107 characters, well under the 200-character gate.
-LINE = "Sorry, I can't join the meeting. My calendar just declared me dead, and the funeral starts at 2 p.m. sharp."
+LINE = "I have to skip the call. I practiced saying 'let's circle back' in the mirror until my reflection resigned."
 
 
 def main() -> None:
